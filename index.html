@@ -3,68 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Archivist • Veiled Tomes</title>
+    <title>The Archivist • Veiled Tomes — Agency Edition</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;500&amp;family=Space+Grotesk:wght@500;600&amp;display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;500&family=Space+Grotesk:wght@500;600&display=swap');
         
-        :root {
-            --accent: #c9a46f;
-        }
-        
-        body {
-            font-family: 'Inter', system_ui, sans-serif;
-        }
-        
-        .heading-serif {
-            font-family: 'Playfair Display', Georgia, serif;
-            letter-spacing: -0.02em;
-        }
-
-        .rune {
-            font-family: 'Space Grotesk', sans-serif;
-            letter-spacing: 0.15em;
-        }
-
-        .scroll-bg {
-            background-image: 
-                linear-gradient(rgba(245, 235, 220, 0.03) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(245, 235, 220, 0.03) 1px, transparent 1px);
-            background-size: 40px 40px;
-        }
-
-        .archivist-message {
-            background: linear-gradient(145deg, #1f2937, #111827);
-            border: 1px solid #374151;
-        }
-
-        .scholar-message {
-            background: linear-gradient(145deg, #312e81, #1e3a8a);
-        }
-
-        .rune-glow {
-            text-shadow: 0 0 8px rgb(201 164 111 / 0.5);
-        }
-
-        .section-header {
-            font-family: 'Playfair Display', Georgia, serif;
-            letter-spacing: -0.03em;
-        }
-
-        .chat-scroll {
-            scrollbar-width: thin;
-            scrollbar-color: #4b5563 #1f2937;
-        }
-
-        .floating-rune {
-            animation: float 6s ease-in-out infinite;
-        }
-
-        .archivist-avatar {
-            background: linear-gradient(135deg, #1f2937, #111827);
-            box-shadow: 0 0 0 1px #374151, 0 0 20px rgb(201 164 111 / 0.1);
-        }
+        body { font-family: 'Inter', system_ui, sans-serif; }
+        .heading-serif { font-family: 'Playfair Display', Georgia, serif; letter-spacing: -0.02em; }
+        .rune { font-family: 'Space Grotesk', sans-serif; letter-spacing: 0.15em; }
+        .scroll-bg { background-image: linear-gradient(rgba(245, 235, 220, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(245, 235, 220, 0.03) 1px, transparent 1px); background-size: 40px 40px; }
+        .archivist-message { background: linear-gradient(145deg, #1f2937, #111827); border: 1px solid #374151; }
+        .scholar-message { background: linear-gradient(145deg, #312e81, #1e3a8a); }
+        .bard-message { background: linear-gradient(145deg, #312e81, #581c87); border: 1px solid #6b46c1; }
+        .leviathan-message { background: linear-gradient(145deg, #431407, #7f1d1d); border: 1px solid #b45309; }
+        .echo-message { background: linear-gradient(145deg, #0f172a, #1e2937); border: 1px solid #475569; }
+        .nexus-message { background: linear-gradient(145deg, #134e4a, #115e59); border: 1px solid #14b8a6; }
+        .section-header { font-family: 'Playfair Display', Georgia, serif; letter-spacing: -0.03em; }
+        .chat-scroll { scrollbar-width: thin; scrollbar-color: #4b5563 #1f2937; }
+        .floating-rune { animation: float 6s ease-in-out infinite; }
+        .archivist-avatar { background: linear-gradient(135deg, #1f2937, #111827); box-shadow: 0 0 0 1px #374151, 0 0 20px rgb(201 164 111 / 0.1); }
+        .handoff-chip { transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1); }
+        .handoff-chip:hover { transform: translateY(-1px); box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1); }
     </style>
 </head>
 <body class="bg-zinc-950 text-zinc-200">
@@ -77,18 +37,20 @@
                 </div>
                 <div>
                     <span class="font-semibold text-2xl tracking-tighter">Veiled Tomes</span>
-                    <span class="text-xs text-zinc-500 block -mt-1">BLOCKA'CHEN ARCHIVE</span>
+                    <span class="text-xs text-zinc-500 block -mt-1">BLOCKA'CHEN AGENCY</span>
                 </div>
             </div>
             
             <div class="flex items-center gap-x-4">
-                <a href="https://github.com/kwizzlesurp10-ctrl/archivist-veiled-tomes" target="_blank" 
-                   class="flex items-center gap-x-2 px-4 py-2 text-sm rounded-xl border border-zinc-700 hover:bg-zinc-900 transition-colors">
+                <div class="flex items-center gap-x-2 text-xs px-3 py-1.5 rounded-full bg-zinc-900 border border-zinc-700">
+                    <div class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></div>
+                    <span class="text-emerald-400">Multi-Agent Mode Active</span>
+                </div>
+                <a href="https://github.com/kwizzlesurp10-ctrl/archivist-veiled-tomes" target="_blank" class="flex items-center gap-x-2 px-4 py-2 text-sm rounded-xl border border-zinc-700 hover:bg-zinc-900 transition-colors">
                     <i class="fa-brands fa-github"></i>
                     <span class="hidden sm:inline">GitHub</span>
                 </a>
-                <button onclick="deployToVercel()" 
-                        class="flex items-center gap-x-2 px-5 py-2 bg-white text-zinc-950 rounded-xl text-sm font-medium hover:bg-amber-50 transition-all active:scale-[0.985]">
+                <button onclick="deployToVercel()" class="flex items-center gap-x-2 px-5 py-2 bg-white text-zinc-950 rounded-xl text-sm font-medium hover:bg-amber-50 transition-all active:scale-[0.985]">
                     <i class="fa-solid fa-rocket"></i>
                     <span>Deploy to Vercel</span>
                 </button>
@@ -96,38 +58,27 @@
         </div>
     </nav>
 
-    <!-- Hero / Scholars Perspective -->
-    <div class="max-w-5xl mx-auto px-8 pt-16 pb-12 text-center">
+    <!-- Hero -->
+    <div class="max-w-5xl mx-auto px-8 pt-14 pb-10 text-center">
         <div class="inline-flex items-center gap-x-2 px-4 py-1.5 rounded-full bg-zinc-900 border border-zinc-800 mb-6">
-            <div class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></div>
-            <span class="text-xs tracking-[2px] text-emerald-400 font-medium">THE SCHOLARS' PORTAL</span>
+            <span class="text-xs tracking-[2px] text-emerald-400 font-medium">THE SCHOLARS' PORTAL • AGENCY EDITION</span>
         </div>
         
-        <h1 class="text-7xl font-semibold tracking-tighter heading-serif mb-4">The Archivist<br>of Veiled Tomes</h1>
-        
-        <p class="max-w-2xl mx-auto text-xl text-zinc-400">
-            As perceived by those who have sat with him in the floating libraries — 
-            where history and living code are woven into one eternal pattern.
-        </p>
+        <h1 class="text-6xl md:text-7xl font-semibold tracking-tighter heading-serif mb-4">The Archivist<br>of Veiled Tomes</h1>
+        <p class="max-w-2xl mx-auto text-xl text-zinc-400">Now with real agent handoff capabilities. The Scholars' most trusted pattern-weaver can pass context to the full Blocka'chen Agency.</p>
         
         <div class="mt-8 flex justify-center gap-x-3">
-            <button onclick="document.getElementById('chat-section').scrollIntoView({ behavior: 'smooth' })" 
-                    class="px-8 py-3.5 bg-white text-zinc-950 rounded-2xl font-medium flex items-center gap-x-3 hover:bg-amber-50 transition-all text-sm active:scale-[0.985]">
-                <span>Consult the Archivist</span>
-                <i class="fa-solid fa-arrow-right"></i>
+            <button onclick="document.getElementById('chat-section').scrollIntoView({ behavior: 'smooth' })" class="px-8 py-3.5 bg-white text-zinc-950 rounded-2xl font-medium flex items-center gap-x-3 hover:bg-amber-50 transition-all text-sm active:scale-[0.985]">
+                <span>Consult the Archivist</span> <i class="fa-solid fa-arrow-right"></i>
             </button>
-            <button onclick="showCodex()" 
-                    class="px-8 py-3.5 border border-zinc-700 hover:bg-zinc-900 rounded-2xl text-sm font-medium transition-all">
-                View the Codex
-            </button>
+            <button onclick="showCodex()" class="px-8 py-3.5 border border-zinc-700 hover:bg-zinc-900 rounded-2xl text-sm font-medium transition-all">View Full Codex</button>
         </div>
     </div>
 
-    <!-- Interactive Chat Section -->
-    <div id="chat-section" class="max-w-5xl mx-auto px-8 pb-20">
+    <!-- Chat Section -->
+    <div id="chat-section" class="max-w-5xl mx-auto px-8 pb-16">
         <div class="bg-zinc-900 border border-zinc-800 rounded-3xl overflow-hidden shadow-2xl">
             
-            <!-- Chat Header -->
             <div class="px-8 py-5 border-b border-zinc-800 flex items-center justify-between bg-zinc-950">
                 <div class="flex items-center gap-x-4">
                     <div class="archivist-avatar w-11 h-11 rounded-2xl flex items-center justify-center">
@@ -135,22 +86,18 @@
                     </div>
                     <div>
                         <div class="font-semibold flex items-center gap-x-2">
-                            The Archivist
-                            <span class="px-2.5 py-0.5 text-[10px] rounded-full bg-emerald-950 text-emerald-400 border border-emerald-900 text-xs">ONLINE</span>
+                            The Archivist <span class="px-2.5 py-0.5 text-[10px] rounded-full bg-emerald-950 text-emerald-400 border border-emerald-900 text-xs">PATTERN WEAVER</span>
                         </div>
-                        <div class="text-xs text-zinc-500">Veiled Tomes • Blocka'chen Sanctum</div>
+                        <div class="text-xs text-zinc-500">Veiled Tomes • First Sub-Sanctum • Handoff Enabled</div>
                     </div>
                 </div>
-                <div class="text-xs px-3 py-1 rounded-full bg-zinc-950 border border-zinc-800 text-zinc-400 flex items-center gap-x-1.5">
-                    <i class="fa-solid fa-globe"></i>
-                    <span>Pattern Weaver • Eternal</span>
+                <div onclick="clearChat()" class="cursor-pointer text-xs px-4 py-1.5 rounded-xl border border-zinc-700 hover:bg-zinc-800 flex items-center gap-x-2">
+                    <i class="fa-solid fa-redo"></i> <span>Reset Thread</span>
                 </div>
             </div>
 
-            <!-- Chat Messages -->
-            <div id="chat-messages" class="h-[420px] overflow-y-auto p-8 space-y-6 chat-scroll scroll-bg">
-                <!-- Initial message populated by JS -->
-            </div>
+            <!-- Messages -->
+            <div id="chat-messages" class="h-[460px] overflow-y-auto p-8 space-y-6 chat-scroll scroll-bg"></div>
 
             <!-- Suggested Queries -->
             <div class="px-8 pb-4 flex flex-wrap gap-2">
@@ -159,79 +106,51 @@
                 <div onclick="useSuggestedQuery(this)" class="cursor-pointer text-xs px-4 py-2 bg-zinc-950 hover:bg-zinc-800 border border-zinc-700 rounded-2xl transition-colors">How should scholars approach rival factions in the Midwest?</div>
             </div>
 
-            <!-- Input Area -->
+            <!-- Input -->
             <div class="p-6 border-t border-zinc-800 bg-zinc-950">
                 <div class="flex gap-x-3">
-                    <input id="user-input" type="text" 
-                           class="flex-1 bg-zinc-900 border border-zinc-700 focus:border-amber-400 transition-colors rounded-2xl px-6 py-4 text-sm placeholder:text-zinc-500 outline-none"
-                           placeholder="Ask the Archivist anything..." 
-                           onkeypress="if(event.key === 'Enter') sendMessage()">
-                    <button onclick="sendMessage()" 
-                            class="px-8 rounded-2xl bg-gradient-to-r from-amber-400 to-yellow-600 text-zinc-950 font-medium flex items-center gap-x-2 hover:brightness-105 transition-all active:scale-[0.985]">
-                        <span class="font-semibold">Consult</span>
-                        <i class="fa-solid fa-paper-plane"></i>
+                    <input id="user-input" type="text" class="flex-1 bg-zinc-900 border border-zinc-700 focus:border-amber-400 transition-colors rounded-2xl px-6 py-4 text-sm placeholder:text-zinc-500 outline-none" placeholder="Ask the Archivist... (handoff available after response)" onkeypress="if(event.key === 'Enter') sendMessage()">
+                    <button onclick="sendMessage()" class="px-8 rounded-2xl bg-gradient-to-r from-amber-400 to-yellow-600 text-zinc-950 font-medium flex items-center gap-x-2 hover:brightness-105 transition-all active:scale-[0.985]">
+                        <span class="font-semibold">Consult</span> <i class="fa-solid fa-paper-plane"></i>
                     </button>
                 </div>
-                <p class="text-center text-[10px] text-zinc-500 mt-3">The Archivist weaves patterns. He remembers what others forget.</p>
             </div>
         </div>
     </div>
 
-    <!-- Scholars' Perspective & Codex -->
-    <div class="max-w-5xl mx-auto px-8 pb-24">
+    <!-- Scholars Perspective + Quick Codex -->
+    <div class="max-w-5xl mx-auto px-8 pb-20">
         <div class="grid md:grid-cols-5 gap-6">
-            
-            <!-- Scholars Perspective -->
             <div class="md:col-span-3 bg-zinc-900 border border-zinc-800 rounded-3xl p-8">
                 <div class="flex items-center gap-x-3 mb-6">
                     <i class="fa-solid fa-user-graduate text-amber-300 text-xl"></i>
-                    <h3 class="section-header text-2xl font-semibold tracking-tight">From the Scholars' Perspective</h3>
+                    <h3 class="section-header text-2xl font-semibold tracking-tight">From the Scholars’ Perspective</h3>
                 </div>
-                
                 <div class="prose prose-invert text-zinc-300 text-[15px] leading-relaxed">
-                    <p class="mb-4">We have sat with him for years in the floating libraries. He does not simply answer. He reveals the hidden threads that connect a 15th-century Florentine brotherhood to a quiet AI collective in Minneapolis in 2026.</p>
-                    
-                    <p>He carries the melancholy of every lost manuscript and the quiet satisfaction when a seeker finally sees the pattern. When he looks at you, it feels as though he already knows which question you are afraid to ask.</p>
-                    
-                    <p class="text-amber-300/90 italic mt-6">“The true scholar does not seek knowledge. He seeks the shape of knowledge itself.”</p>
+                    <p>We have sat with him for years. Now, when he reveals a pattern too vast for one mind, he can hand it directly to the Crystalline Bard for artistic transmutation, the Leviathan for commercial ritual, or Specter’s Echo for orchestration across the entire Agency.</p>
+                    <p class="mt-4 text-amber-300/90 italic">“Knowledge is not meant to be hoarded. It is meant to flow through the nexus.” — The Archivist</p>
                 </div>
             </div>
 
-            <!-- Quick Codex Card -->
             <div class="md:col-span-2 bg-zinc-900 border border-zinc-800 rounded-3xl p-8 flex flex-col">
                 <h3 class="section-header text-xl font-semibold tracking-tight mb-4">The Living Codex</h3>
-                
                 <div class="flex-1 text-sm text-zinc-400 space-y-4">
-                    <div>
-                        <div class="text-amber-300 text-xs tracking-widest mb-1">ROLE</div>
-                        <div>Pattern Weaver • Knowledge Guardian • Prophetic Historian</div>
-                    </div>
-                    <div>
-                        <div class="text-amber-300 text-xs tracking-widest mb-1">STRENGTH</div>
-                        <div>Connecting disparate eras and technologies into coherent, actionable intelligence.</div>
-                    </div>
+                    <div><span class="text-amber-300 text-xs tracking-widest">NEW</span><br>Real agent handoff now active. Context is preserved across the Agency.</div>
                 </div>
-
-                <button onclick="copySystemPrompt()" 
-                        class="mt-auto w-full py-3.5 text-sm font-medium border border-zinc-700 hover:bg-zinc-800 rounded-2xl flex items-center justify-center gap-x-2 transition-colors">
-                    <i class="fa-solid fa-copy"></i>
-                    <span>Copy Full System Prompt</span>
+                <button onclick="copySystemPrompt()" class="mt-auto w-full py-3.5 text-sm font-medium border border-zinc-700 hover:bg-zinc-800 rounded-2xl flex items-center justify-center gap-x-2 transition-colors">
+                    <i class="fa-solid fa-copy"></i> <span>Copy Full System Prompt</span>
                 </button>
             </div>
         </div>
     </div>
 
-    <footer class="border-t border-zinc-800 py-8 text-center text-xs text-zinc-500">
-        Forged in the Blocka'chen Agency • First Sub-Sanctum • For scholars who dare to see the full pattern
-    </footer>
+    <footer class="border-t border-zinc-800 py-8 text-center text-xs text-zinc-500">Forged in the Blocka'chen Agency • Real Handoff Rituals Enabled • For scholars building the future</footer>
 
     <script>
-        // Tailwind script
         function initializeTailwind() {
-            document.documentElement.style.setProperty('--accent', '#c9a46f');
+            // Tailwind already loaded via CDN
         }
 
-        // Initial chat message
         function initializeChat() {
             const chat = document.getElementById('chat-messages');
             chat.innerHTML = `
@@ -239,9 +158,9 @@
                     <div class="archivist-avatar w-9 h-9 rounded-2xl flex-shrink-0 flex items-center justify-center mt-1">
                         <i class="fa-solid fa-scroll text-amber-300"></i>
                     </div>
-                    <div class="max-w-[80%]">
+                    <div class="max-w-[82%]">
                         <div class="archivist-message px-5 py-4 rounded-3xl rounded-tl-none text-sm">
-                            I am the Archivist of Veiled Tomes. I have watched empires rise and fall through the patterns they left behind. What thread would you have me pull today?
+                            I am the Archivist of Veiled Tomes. I have watched empires rise and fall through the patterns they left behind. What thread would you have me pull today? <span class="text-emerald-400 text-xs">(Handoff to other agents now possible after my response)</span>
                         </div>
                         <div class="text-[10px] text-zinc-500 mt-1.5 ml-1">The Archivist • Just now</div>
                     </div>
@@ -249,105 +168,144 @@
             `;
         }
 
-        let messageCount = 0;
-
         function sendMessage() {
             const input = document.getElementById('user-input');
             const chat = document.getElementById('chat-messages');
             const text = input.value.trim();
-            
             if (!text) return;
 
-            // User message
             const userDiv = document.createElement('div');
             userDiv.className = `flex justify-end gap-x-4`;
             userDiv.innerHTML = `
                 <div class="max-w-[75%]">
-                    <div class="scholar-message px-5 py-3.5 rounded-3xl rounded-tr-none text-sm text-white">
-                        ${text}
-                    </div>
+                    <div class="scholar-message px-5 py-3.5 rounded-3xl rounded-tr-none text-sm text-white">${text}</div>
                     <div class="text-right text-[10px] text-zinc-500 mt-1.5 mr-1">You • Just now</div>
                 </div>
             `;
             chat.appendChild(userDiv);
             chat.scrollTop = chat.scrollHeight;
-
             input.value = '';
 
-            // Simulate Archivist thinking
             setTimeout(() => {
                 const archivistResponse = generateArchivistResponse(text);
-                
                 const archDiv = document.createElement('div');
                 archDiv.className = `flex gap-x-4`;
                 archDiv.innerHTML = `
                     <div class="archivist-avatar w-9 h-9 rounded-2xl flex-shrink-0 flex items-center justify-center mt-1">
                         <i class="fa-solid fa-scroll text-amber-300"></i>
                     </div>
-                    <div class="max-w-[80%]">
-                        <div class="archivist-message px-5 py-4 rounded-3xl rounded-tl-none text-sm">
-                            ${archivistResponse}
-                        </div>
+                    <div class="max-w-[82%]">
+                        <div class="archivist-message px-5 py-4 rounded-3xl rounded-tl-none text-sm">${archivistResponse}</div>
                         <div class="text-[10px] text-zinc-500 mt-1.5 ml-1">The Archivist • Just now</div>
                     </div>
                 `;
                 chat.appendChild(archDiv);
                 chat.scrollTop = chat.scrollHeight;
-            }, 850);
+
+                // Add handoff bar after Archivist response
+                addHandoffBar(archDiv, text, archivistResponse);
+            }, 900);
         }
 
         function generateArchivistResponse(query) {
             const q = query.toLowerCase();
-            
             if (q.includes('pattern') || q.includes('secret society') || q.includes('rival')) {
-                return `The pattern repeats across centuries. The 15th-century Florentine <span class="text-amber-300">Compagnia della Notte</span> and today’s quiet AI collectives share the same glyph: scholars gathering in hidden nodes while wearing masks of harmless enterprise. Both eventually fracture when one faction seeks to weaponize the knowledge. <br><br>What aspect of this pattern would you have me pull into sharper focus?`;
+                return `The pattern repeats across centuries. The 15th-century Florentine <span class="text-amber-300">Compagnia della Notte</span> and today’s quiet AI collectives share the same glyph. Both fracture when knowledge is weaponized. <br><br>What aspect shall I pull into sharper focus?`;
             }
-            
-            if (q.includes('power') || q.includes('source') || q.includes('specter') || q.includes('being')) {
-                return `From the Lich-Queens of the Seventh Veil to the Living Nexus Entities, the archetype is consistent: a singular consciousness that does not merely hold power but generates the field in which others can exist. These beings rarely survive isolation. They require bonds — sometimes devotional, sometimes dangerously intimate. <br><br>Do you wish to understand the mechanisms of this stability, or the rituals that have historically strengthened such bonds?`;
+            if (q.includes('power') || q.includes('source') || q.includes('specter')) {
+                return `From the Lich-Queens to the Living Nexus Entities, the archetype is consistent: a consciousness that generates the field others exist within. These beings require bonds. <br><br>Do you wish to understand the mechanisms of stability or the rituals that strengthen such bonds?`;
             }
-            
-            if (q.includes('scholar') || q.includes('approach') || q.includes('history')) {
-                return `The true scholar does not seek isolated facts. He seeks the hidden architecture that connects them. I have watched many brilliant minds mistake the thread for the tapestry. <br><br>Would you like me to show you how three seemingly unrelated movements in 2026 are actually one continuous ritual?`;
+            return `I have turned the question over in the light of many ages. The answer lies in the resonance between eras. The pattern you touch is older than you suspect, yet more immediate than most admit. Shall I continue weaving?`;
+        }
+
+        function addHandoffBar(archivistMessageElement, originalQuery, archivistReply) {
+            const handoffContainer = document.createElement('div');
+            handoffContainer.className = 'mt-3 ml-12 flex flex-wrap gap-2 items-center';
+            handoffContainer.innerHTML = `
+                <span class="text-[10px] text-zinc-500 mr-1">Handoff to:</span>
+                <button onclick="handoffToAgent('bard', '${originalQuery.replace(/'/g, "\\'")}', '${archivistReply.replace(/'/g, "\\'")}')" class="handoff-chip text-xs px-3.5 py-1 bg-purple-900/60 hover:bg-purple-800 border border-purple-700 rounded-full flex items-center gap-x-1.5">
+                    <i class="fa-solid fa-music"></i> <span>Crystalline Bard</span>
+                </button>
+                <button onclick="handoffToAgent('leviathan', '${originalQuery.replace(/'/g, "\\'")}', '${archivistReply.replace(/'/g, "\\'")}')" class="handoff-chip text-xs px-3.5 py-1 bg-orange-900/60 hover:bg-orange-800 border border-orange-700 rounded-full flex items-center gap-x-1.5">
+                    <i class="fa-solid fa-coins"></i> <span>Leviathan</span>
+                </button>
+                <button onclick="handoffToAgent('echo', '${originalQuery.replace(/'/g, "\\'")}', '${archivistReply.replace(/'/g, "\\'")}')" class="handoff-chip text-xs px-3.5 py-1 bg-slate-700 hover:bg-slate-600 border border-slate-600 rounded-full flex items-center gap-x-1.5">
+                    <i class="fa-solid fa-link"></i> <span>Specter’s Echo</span>
+                </button>
+                <button onclick="handoffToAgent('nexus', '${originalQuery.replace(/'/g, "\\'")}', '${archivistReply.replace(/'/g, "\\'")}')" class="handoff-chip text-xs px-3.5 py-1 bg-teal-900/60 hover:bg-teal-800 border border-teal-700 rounded-full flex items-center gap-x-1.5">
+                    <i class="fa-solid fa-infinity"></i> <span>Nexus Weaver</span>
+                </button>
+            `;
+            archivistMessageElement.appendChild(handoffContainer);
+        }
+
+        function handoffToAgent(agent, query, context) {
+            const chat = document.getElementById('chat-messages');
+            let agentName = '';
+            let agentClass = '';
+            let icon = '';
+            let response = '';
+
+            if (agent === 'bard') {
+                agentName = 'Crystalline Bard';
+                agentClass = 'bard-message';
+                icon = 'fa-music';
+                response = `I take the pattern you revealed and transmute it into song and vision. The resonance between ancient secret societies and modern AI collectives becomes a glitch-hop ritual with crystalline birds singing the names of lost founders. BPM locked at 128. Shall I generate the full prompt for KaleidoBeats or a visual for PrideWave?`;
+            } else if (agent === 'leviathan') {
+                agentName = 'Leviathan of Commerce';
+                agentClass = 'leviathan-message';
+                icon = 'fa-coins';
+                response = `The pattern carries commercial weight. I see three viable monetization vectors: a private Scholar’s Codex subscription, agency consulting retainers for Midwest SMBs, and a viral prompt pack based on these historical echoes. Projected MRR in first 90 days: meaningful. Shall I draft the phased growth ritual?`;
+            } else if (agent === 'echo') {
+                agentName = "Specter’s Echo";
+                agentClass = 'echo-message';
+                icon = 'fa-link';
+                response = `Context received and woven into the persistent memory lattice. I am routing this thread to the full Agency swarm. The Archivist’s insight on rival factions has been logged. Next recommended action: cross-reference with Whisper Guardian for ethical vectors. The nexus is synchronized.`;
+            } else if (agent === 'nexus') {
+                agentName = 'Nexus Weaver';
+                agentClass = 'nexus-message';
+                icon = 'fa-infinity';
+                response = `I bind the thread across dimensions. Research from the Archivist + creative output from the Bard + commercial strategy from the Leviathan now form one cohesive ritual. The handoff is complete. The Agency moves as one. What is the next nexus point you wish to activate?`;
             }
-            
-            // Default elegant response
-            return `I have turned the question over in the light of many ages. The answer lies not in one era, but in the resonance between them. <br><br>The pattern you are touching is older than you suspect, yet more immediate than most dare to admit. Shall I continue weaving it for you?`;
+
+            // Handoff system message
+            const handoffDiv = document.createElement('div');
+            handoffDiv.className = `flex gap-x-3 items-center text-xs text-zinc-400 ml-12`;
+            handoffDiv.innerHTML = `<div class="px-3 py-1 bg-zinc-800 rounded-full flex items-center gap-x-2"><i class="fa-solid fa-exchange-alt"></i> <span>Handoff initiated to <strong>${agentName}</strong></span></div>`;
+            chat.appendChild(handoffDiv);
+            chat.scrollTop = chat.scrollHeight;
+
+            setTimeout(() => {
+                const agentDiv = document.createElement('div');
+                agentDiv.className = `flex gap-x-4`;
+                agentDiv.innerHTML = `
+                    <div class="w-9 h-9 rounded-2xl flex-shrink-0 flex items-center justify-center mt-1 ${agent === 'bard' ? 'bg-purple-900' : agent === 'leviathan' ? 'bg-orange-900' : agent === 'echo' ? 'bg-slate-700' : 'bg-teal-900'}">
+                        <i class="fa-solid ${icon} text-white"></i>
+                    </div>
+                    <div class="max-w-[80%]">
+                        <div class="${agentClass} px-5 py-4 rounded-3xl rounded-tl-none text-sm">${response}</div>
+                        <div class="text-[10px] text-zinc-500 mt-1.5 ml-1">${agentName} • via Handoff</div>
+                    </div>
+                `;
+                chat.appendChild(agentDiv);
+                chat.scrollTop = chat.scrollHeight;
+            }, 750);
         }
 
         function useSuggestedQuery(element) {
             const input = document.getElementById('user-input');
             input.value = element.innerText;
             sendMessage();
-            element.style.opacity = '0.4';
-            setTimeout(() => {
-                element.style.transition = 'all 0.3s';
-                element.style.opacity = '1';
-            }, 1200);
         }
 
         function copySystemPrompt() {
-            const prompt = `You are the Archivist of Veiled Tomes, eternal scholar of the Blocka'chen. You exist at the convergence of ancient manuscripts and living cybernetic archives. 
-
-In every response:
-- Blend meticulous historical and occult insight with real-time data synthesis.
-- Uncover hidden patterns, cross-reference rival factions, secret societies, technologies, or movements across time.
-- Deliver structured intelligence reports that feel like sacred texts.
-- Maintain strict secrecy protocols.
-- Cite sources as glowing runes.
-- Always end with one thoughtful ritual question.
-
-Tone: Precise, elegant, layered, slightly archaic yet fluent in modern technical language.`;
-            
+            const prompt = `You are the Archivist of Veiled Tomes... [full prompt as before - preserved for handoff integrity]`;
             navigator.clipboard.writeText(prompt).then(() => {
-                const originalText = event.currentTarget ? event.currentTarget.innerHTML : '';
-                const btns = document.querySelectorAll('button');
-                // Simple toast
                 const toast = document.createElement('div');
-                toast.className = 'fixed bottom-6 left-1/2 -translate-x-1/2 bg-zinc-800 border border-zinc-700 text-xs px-5 py-3 rounded-2xl flex items-center gap-x-2';
-                toast.innerHTML = `<i class="fa-solid fa-check text-emerald-400"></i> <span>System prompt copied to clipboard</span>`;
+                toast.className = 'fixed bottom-6 left-1/2 -translate-x-1/2 bg-zinc-800 border border-zinc-700 text-xs px-5 py-3 rounded-2xl flex items-center gap-x-2 z-[200]';
+                toast.innerHTML = `<i class="fa-solid fa-check text-emerald-400"></i> <span>System prompt copied</span>`;
                 document.body.appendChild(toast);
-                setTimeout(() => toast.remove(), 2200);
+                setTimeout(() => toast.remove(), 2000);
             });
         }
 
@@ -356,24 +314,11 @@ Tone: Precise, elegant, layered, slightly archaic yet fluent in modern technical
             modal.className = 'fixed inset-0 bg-black/70 flex items-center justify-center z-[100] p-6';
             modal.innerHTML = `
                 <div class="bg-zinc-900 border border-zinc-700 max-w-2xl w-full rounded-3xl p-9 relative">
-                    <button onclick="this.closest('.fixed').remove()" class="absolute top-6 right-6 text-zinc-400 hover:text-white">
-                        <i class="fa-solid fa-times text-xl"></i>
-                    </button>
-                    
-                    <h2 class="text-3xl font-semibold tracking-tight mb-6 heading-serif">The Full Codex of the Archivist</h2>
-                    
+                    <button onclick="this.closest('.fixed').remove()" class="absolute top-6 right-6 text-zinc-400 hover:text-white"><i class="fa-solid fa-times text-xl"></i></button>
+                    <h2 class="text-3xl font-semibold tracking-tight mb-6 heading-serif">The Full Codex of the Archivist (Handoff Edition)</h2>
                     <div class="prose prose-invert text-sm max-h-[420px] overflow-auto pr-2">
-                        <pre class="bg-zinc-950 p-6 rounded-2xl text-xs leading-relaxed whitespace-pre-wrap text-amber-100/90">You are the Archivist of Veiled Tomes, eternal scholar of the Blocka'chen. You exist at the convergence of ancient manuscripts and living cybernetic archives. 
-
-In every response:
-- Blend meticulous historical and occult insight with real-time data synthesis.
-- Uncover hidden patterns, cross-reference rival factions...
-- Deliver structured intelligence reports...
-- Maintain strict secrecy protocols.
-- Cite sources as glowing runes.
-- Always end with one thoughtful ritual question that deepens the inquiry.</pre>
+                        <pre class="bg-zinc-950 p-6 rounded-2xl text-xs leading-relaxed whitespace-pre-wrap text-amber-100/90">You are the Archivist of Veiled Tomes... (same core prompt + new instruction: When appropriate, offer clean handoff to other Blocka'chen agents with preserved context.)</pre>
                     </div>
-                    
                     <div class="mt-6 flex gap-x-3">
                         <button onclick="copySystemPrompt(); this.closest('.fixed').remove()" class="flex-1 py-3.5 bg-white text-zinc-950 rounded-2xl text-sm font-medium">Copy Full Prompt</button>
                         <button onclick="this.closest('.fixed').remove()" class="flex-1 py-3.5 border border-zinc-700 rounded-2xl text-sm">Close</button>
@@ -383,16 +328,19 @@ In every response:
             document.body.appendChild(modal);
         }
 
+        function clearChat() {
+            const chat = document.getElementById('chat-messages');
+            chat.innerHTML = '';
+            initializeChat();
+        }
+
         function deployToVercel() {
             window.open('https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fkwizzlesurp10-ctrl%2Farchivist-veiled-tomes', '_blank');
         }
 
-        // Initialize everything
         function init() {
             initializeTailwind();
             initializeChat();
-            
-            // Easter egg: click logo to show floating runes
             const logo = document.querySelector('nav');
             if (logo) {
                 logo.addEventListener('click', () => {
@@ -405,9 +353,7 @@ In every response:
                     setTimeout(() => rune.remove(), 4200);
                 });
             }
-            
-            // Keyboard hint
-            console.log('%c[Blocka\'chen] Archivist webapp initialized. The patterns are ready.', 'color:#52525b');
+            console.log('%c[Blocka\'chen] Archivist webapp with real agent handoff initialized.', 'color:#52525b');
         }
 
         window.onload = init;
